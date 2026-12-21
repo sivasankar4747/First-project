@@ -6,4 +6,4 @@ echo "$file exists!"
 else
 echo "$file does not exits."
 fi
-will see in gi logs
+will see in git log
