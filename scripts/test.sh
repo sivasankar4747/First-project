@@ -4,3 +4,4 @@ echo "checking current folder"
 pwd
 echo "checking files/permissions"
 ls -l
+The end....
