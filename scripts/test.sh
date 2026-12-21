@@ -1,7 +1,6 @@
 #!/bin/bash
-echo "Hi i am siva i am learing devops at FLM this is the lab setup for $(whoami)"
+echo "Hi i am siva i am learing devops with FLM this is the lab setup $(whoami)"
 echo "checking current folder"
 pwd
-echo "checking files and permissions"
+echo "checking files/permissions"
 ls -l
-
