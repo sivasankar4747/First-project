@@ -9,5 +9,3 @@ elif [ -d "$taget" ]; then
 else
 	echo "$target does not exist."
 fi
-
-
