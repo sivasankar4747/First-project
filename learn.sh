@@ -8,4 +8,4 @@ elif [ -d "$taget" ]; then
 	which $target
 else
 	echo "$target does not exist."
-fi
+
